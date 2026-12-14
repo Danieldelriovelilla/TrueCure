@@ -100,6 +100,7 @@ NumPy and SciPy.
 ## Authors
 
 - Daniel del Río Velilla (UPM)
+- Fernando Sánchez Iglesias (UPM)
 
 ## License
 
@@ -110,5 +111,5 @@ non-commercial use. Commercial use requires a separate licence from the author.
 
 Paper in preparation. Until then, please cite this repository:
 
-> del Río Velilla, D. *TrueCure: dimensional compensation of curing moulds for composite parts*
+> del Río Velilla, D., Sánchez Iglesias, F. *TrueCure: dimensional compensation of curing moulds for composite parts*
 > (2026). https://github.com/Danieldelriovelilla/TrueCure
