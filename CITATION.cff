@@ -8,7 +8,7 @@ abstract: >-
   resulting shape deviation (spring-in, warpage), and iteratively corrects the tool surface so
   that the cured part ends up with the nominal geometry.
 authors:
-  - family-names: "del Rio Velilla"
+  - family-names: "del-Río-Velilla"
     given-names: "Daniel"
     orcid: "https://orcid.org/0000-0002-5999-157X"
     affiliation: "Universidad Politécnica de Madrid (UPM)"
