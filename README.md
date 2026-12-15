@@ -1,5 +1,7 @@
 # TrueCure
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25231969.svg)](https://doi.org/10.5281/zenodo.25231969)
+
 **Dimensional compensation of curing moulds for composite parts.**
 
 ![Compensation of an L-profile tool: nominal tool surface, compensated tool surface and residual deviation of the cured part](figures/hero_compensation_3d.png)

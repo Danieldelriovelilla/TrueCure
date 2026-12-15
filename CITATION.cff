@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
+doi: 10.5281/zenodo.25231969
 title: "TrueCure: dimensional compensation of curing moulds for composite parts"
 abstract: >-
   TrueCure simulates the cure of a composite laminate on its mould, the demoulding and the
