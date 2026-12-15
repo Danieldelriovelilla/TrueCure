@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "TrueCure: dimensional compensation of curing moulds for composite parts"
+abstract: >-
+  TrueCure simulates the cure of a composite laminate on its mould, the demoulding and the
+  resulting shape deviation (spring-in, warpage), and iteratively corrects the tool surface so
+  that the cured part ends up with the nominal geometry.
+authors:
+  - family-names: "del Rio Velilla"
+    given-names: "Daniel"
+    orcid: "https://orcid.org/0000-0002-5999-157X"
+    affiliation: "Universidad Politécnica de Madrid (UPM)"
+  - family-names: "Sánchez Iglesias"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0000-0001-7364-1691"
+    affiliation: "Universidad Politécnica de Madrid (UPM)"
+repository-code: "https://github.com/Danieldelriovelilla/TrueCure"
+license: PolyForm-Noncommercial-1.0.0
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - composites
+  - cure simulation
+  - spring-in
+  - tool compensation
+  - CalculiX
