@@ -1,6 +1,6 @@
 # TrueCure
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25231969.svg)](https://doi.org/10.5281/zenodo.25231969)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25231968.svg)](https://doi.org/10.5281/zenodo.25231968)
 
 **Dimensional compensation of curing moulds for composite parts.**
 
