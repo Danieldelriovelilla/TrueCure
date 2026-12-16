@@ -114,4 +114,4 @@ non-commercial use. Commercial use requires a separate licence from the author.
 Paper in preparation. Until then, please cite this repository:
 
 > del Río Velilla, D., Sánchez Iglesias, F. *TrueCure: dimensional compensation of curing moulds for composite parts*
-> (2026). https://github.com/Danieldelriovelilla/TrueCure
+> (2026) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25231968
