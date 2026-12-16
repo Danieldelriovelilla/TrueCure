@@ -101,7 +101,7 @@ NumPy and SciPy.
 
 ## Authors
 
-- Daniel del Río Velilla (UPM)
+- Daniel del-Río-Velilla (UPM)
 - Fernando Sánchez Iglesias (UPM)
 
 ## License
