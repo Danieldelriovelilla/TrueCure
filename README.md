@@ -115,3 +115,14 @@ Paper in preparation. Until then, please cite this repository:
 
 > del Río Velilla, D., Sánchez Iglesias, F. *TrueCure: dimensional compensation of curing moulds for composite parts*
 > (2026) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25231968
+
+```bibtex
+@software{delriovelilla_truecure_2026,
+  author    = {del Río Velilla, Daniel and Sánchez Iglesias, Fernando},
+  title     = {TrueCure: dimensional compensation of curing moulds for composite parts},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25231968},
+  url       = {https://doi.org/10.5281/zenodo.25231968}
+}
+```
